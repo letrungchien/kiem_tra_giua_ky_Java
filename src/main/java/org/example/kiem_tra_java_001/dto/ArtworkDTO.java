@@ -1,6 +1,7 @@
 package org.example.kiem_tra_java_001.dto;
 
 import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.PastOrPresent;
 import jakarta.validation.constraints.Size;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -18,5 +19,6 @@ public class ArtworkDTO {
     private String title;
     @NotBlank(message = "Không được để trống")
     private String artist;
+    @PastOrPresent(message = "Không được chọn tương lai")
     private LocalDate date;
 }
